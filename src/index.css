@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-vault-border;
+  }
+
+  body {
+    @apply bg-vault-bg text-vault-text;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #2a2a3a;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #3a3a4a;
+  }
+
+  ::selection {
+    background: rgba(79, 110, 247, 0.3);
+    color: white;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-vault-accent hover:bg-vault-accent-hover text-white font-medium px-4 py-2 rounded-lg transition-all duration-200 active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply bg-vault-surface hover:bg-vault-surface-hover border border-vault-border text-vault-text font-medium px-4 py-2 rounded-lg transition-all duration-200;
+  }
+
+  .btn-danger {
+    @apply bg-red-600/20 hover:bg-red-600/30 text-red-400 border border-red-600/30 font-medium px-4 py-2 rounded-lg transition-all duration-200;
+  }
+
+  .input-field {
+    @apply bg-vault-surface border border-vault-border rounded-lg px-4 py-2.5 text-vault-text placeholder-vault-text-dim focus:outline-none focus:border-vault-accent focus:ring-1 focus:ring-vault-accent/50 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-vault-surface border border-vault-border rounded-xl p-5;
+  }
+
+  .card-hover {
+    @apply card hover:border-vault-border-light hover:bg-vault-surface-hover transition-all duration-200 cursor-pointer;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-note {
+    @apply badge bg-blue-500/20 text-blue-400;
+  }
+
+  .badge-secret {
+    @apply badge bg-amber-500/20 text-amber-400;
+  }
+
+  .badge-env {
+    @apply badge bg-green-500/20 text-green-400;
+  }
+
+  .badge-recovery {
+    @apply badge bg-purple-500/20 text-purple-400;
+  }
+
+  .badge-credential {
+    @apply badge bg-cyan-500/20 text-cyan-400;
+  }
+
+  .badge-snippet {
+    @apply badge bg-rose-500/20 text-rose-400;
+  }
+}

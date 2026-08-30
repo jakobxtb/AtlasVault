@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+target/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.atlasvault
+*.atlasvault.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tauri
+src-tauri/target/
+src-tauri/WixTools/
+src-tauri/Frameworks/
+
+# Temporary
+*.tmp
+*.bak
+*.log
